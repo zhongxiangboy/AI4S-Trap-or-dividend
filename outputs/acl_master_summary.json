@@ -1,0 +1,62 @@
+{
+  "total_rows_2016_2026": 94026,
+  "dropped_frontmatter_or_proceedings": 5,
+  "master_csv_path": "data/acl_master_2016_2026.csv",
+  "by_year_and_tier": {
+    "2016": {
+      "workshop_other": 3372,
+      "findings": 3,
+      "main_top": 843
+    },
+    "2017": {
+      "workshop_other": 2445,
+      "findings": 5,
+      "main_top": 929
+    },
+    "2018": {
+      "workshop_other": 3408,
+      "findings": 8,
+      "main_top": 1342
+    },
+    "2019": {
+      "workshop_other": 3103,
+      "findings": 8,
+      "main_top": 1832
+    },
+    "2020": {
+      "workshop_other": 5098,
+      "findings": 459,
+      "main_top": 1605
+    },
+    "2021": {
+      "workshop_other": 3613,
+      "findings": 901,
+      "main_top": 2482
+    },
+    "2022": {
+      "workshop_other": 5206,
+      "findings": 1155,
+      "main_top": 2094
+    },
+    "2023": {
+      "workshop_other": 4187,
+      "findings": 2219,
+      "main_top": 2530
+    },
+    "2024": {
+      "workshop_other": 6349,
+      "findings": 2458,
+      "main_top": 3129
+    },
+    "2025": {
+      "workshop_other": 7772,
+      "findings": 3297,
+      "main_top": 3628
+    },
+    "2026": {
+      "workshop_other": 7683,
+      "findings": 5268,
+      "main_top": 5595
+    }
+  }
+}

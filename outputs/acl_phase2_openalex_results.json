@@ -1,0 +1,263 @@
+{
+  "overview": {
+    "total_top_rows": 41790,
+    "analyzed_rows_2020_2026": 32203
+  },
+  "coverage_2020_2026": {
+    "2020": {
+      "total_top_papers": 2064,
+      "with_doi": 2064,
+      "oa_matched": 2063,
+      "match_rate_of_doi_pct": 99.95,
+      "inst_complete_pct_of_matched": 93.41,
+      "company_inst_pct_of_matched": 33.64,
+      "funding_pct_of_matched": 61.75
+    },
+    "2021": {
+      "total_top_papers": 3383,
+      "with_doi": 3369,
+      "oa_matched": 3366,
+      "match_rate_of_doi_pct": 99.91,
+      "inst_complete_pct_of_matched": 97.27,
+      "company_inst_pct_of_matched": 33.16,
+      "funding_pct_of_matched": 61.88
+    },
+    "2022": {
+      "total_top_papers": 3249,
+      "with_doi": 3247,
+      "oa_matched": 3241,
+      "match_rate_of_doi_pct": 99.82,
+      "inst_complete_pct_of_matched": 96.85,
+      "company_inst_pct_of_matched": 33.26,
+      "funding_pct_of_matched": 62.91
+    },
+    "2023": {
+      "total_top_papers": 4749,
+      "with_doi": 4735,
+      "oa_matched": 4729,
+      "match_rate_of_doi_pct": 99.87,
+      "inst_complete_pct_of_matched": 97.06,
+      "company_inst_pct_of_matched": 27.3,
+      "funding_pct_of_matched": 63.02
+    },
+    "2024": {
+      "total_top_papers": 5587,
+      "with_doi": 5584,
+      "oa_matched": 5571,
+      "match_rate_of_doi_pct": 99.77,
+      "inst_complete_pct_of_matched": 91.74,
+      "company_inst_pct_of_matched": 20.18,
+      "funding_pct_of_matched": 63.22
+    },
+    "2025": {
+      "total_top_papers": 6925,
+      "with_doi": 6917,
+      "oa_matched": 6909,
+      "match_rate_of_doi_pct": 99.88,
+      "inst_complete_pct_of_matched": 90.82,
+      "company_inst_pct_of_matched": 18.61,
+      "funding_pct_of_matched": 59.98
+    },
+    "2026": {
+      "total_top_papers": 10863,
+      "with_doi": 10863,
+      "oa_matched": 8625,
+      "match_rate_of_doi_pct": 79.4,
+      "inst_complete_pct_of_matched": 91.44,
+      "company_inst_pct_of_matched": 18.14,
+      "funding_pct_of_matched": 60.92
+    }
+  },
+  "stratification": {
+    "resource_share_2020_2026": {
+      "2020": {
+        "count": 1927,
+        "industry_backed": 36.01,
+        "academia_large": 8.67,
+        "academia_medium": 24.13,
+        "academia_small": 31.19
+      },
+      "2021": {
+        "count": 3274,
+        "industry_backed": 34.09,
+        "academia_large": 10.26,
+        "academia_medium": 23.24,
+        "academia_small": 32.41
+      },
+      "2022": {
+        "count": 3139,
+        "industry_backed": 34.34,
+        "academia_large": 13.03,
+        "academia_medium": 25.33,
+        "academia_small": 27.3
+      },
+      "2023": {
+        "count": 4590,
+        "industry_backed": 28.13,
+        "academia_large": 17.28,
+        "academia_medium": 26.86,
+        "academia_small": 27.73
+      },
+      "2024": {
+        "count": 5111,
+        "industry_backed": 21.99,
+        "academia_large": 26.12,
+        "academia_medium": 27.84,
+        "academia_small": 24.05
+      },
+      "2025": {
+        "count": 6275,
+        "industry_backed": 20.49,
+        "academia_large": 31.97,
+        "academia_medium": 27.12,
+        "academia_small": 20.41
+      },
+      "2026": {
+        "count": 7887,
+        "industry_backed": 19.84,
+        "academia_large": 34.11,
+        "academia_medium": 25.16,
+        "academia_small": 20.9
+      }
+    },
+    "recent_2023_2026_by_resource_tier": {
+      "industry_backed": {
+        "count": 5266,
+        "has_compute_heavy_pct": 31.48,
+        "has_open_llm_pct": 8.81,
+        "has_closed_api_pct": 7.52,
+        "has_prompt_eval_pct": 64.19,
+        "mean_fwci": 4.979,
+        "median_fwci": 1.499,
+        "mean_citations": 41.47
+      },
+      "academia_large": {
+        "count": 6824,
+        "has_compute_heavy_pct": 26.42,
+        "has_open_llm_pct": 10.23,
+        "has_closed_api_pct": 8.59,
+        "has_prompt_eval_pct": 66.63,
+        "mean_fwci": 6.34,
+        "median_fwci": 1.76,
+        "mean_citations": 37.42
+      },
+      "academia_medium": {
+        "count": 6342,
+        "has_compute_heavy_pct": 27.45,
+        "has_open_llm_pct": 8.36,
+        "has_closed_api_pct": 6.84,
+        "has_prompt_eval_pct": 60.42,
+        "mean_fwci": 4.191,
+        "median_fwci": 1.173,
+        "mean_citations": 25.27
+      },
+      "academia_small": {
+        "count": 5431,
+        "has_compute_heavy_pct": 28.12,
+        "has_open_llm_pct": 7.0,
+        "has_closed_api_pct": 5.56,
+        "has_prompt_eval_pct": 56.73,
+        "mean_fwci": 3.367,
+        "median_fwci": 0.848,
+        "mean_citations": 19.11
+      }
+    }
+  },
+  "disambiguated_attrition": {
+    "2020": {
+      "academia_small_only_n": 728,
+      "academia_small_only_2yr_attrition_pct": 41.9,
+      "academia_large_n": 938,
+      "academia_large_2yr_attrition_pct": 37.74,
+      "industry_backed_n": 2349,
+      "industry_backed_2yr_attrition_pct": 34.61,
+      "small_minus_industry_pp": 7.29,
+      "small_survivor_migrated_to_large_or_industry_pct": 43.5
+    },
+    "2021": {
+      "academia_small_only_n": 1181,
+      "academia_small_only_2yr_attrition_pct": 52.24,
+      "academia_large_n": 1809,
+      "academia_large_2yr_attrition_pct": 43.12,
+      "industry_backed_n": 3595,
+      "industry_backed_2yr_attrition_pct": 41.78,
+      "small_minus_industry_pp": 10.46,
+      "small_survivor_migrated_to_large_or_industry_pct": 51.77
+    },
+    "2022": {
+      "academia_small_only_n": 1015,
+      "academia_small_only_2yr_attrition_pct": 41.87,
+      "academia_large_n": 2202,
+      "academia_large_2yr_attrition_pct": 39.74,
+      "industry_backed_n": 4018,
+      "industry_backed_2yr_attrition_pct": 38.9,
+      "small_minus_industry_pp": 2.97,
+      "small_survivor_migrated_to_large_or_industry_pct": 50.0
+    },
+    "2023": {
+      "academia_small_only_n": 1439,
+      "academia_small_only_2yr_attrition_pct": 53.86,
+      "academia_large_n": 4192,
+      "academia_large_2yr_attrition_pct": 46.14,
+      "industry_backed_n": 5136,
+      "industry_backed_2yr_attrition_pct": 45.39,
+      "small_minus_industry_pp": 8.47,
+      "small_survivor_migrated_to_large_or_industry_pct": 48.64
+    },
+    "2024": {
+      "academia_small_only_n": 1524,
+      "academia_small_only_2yr_attrition_pct": 56.3,
+      "academia_large_n": 7200,
+      "academia_large_2yr_attrition_pct": 52.25,
+      "industry_backed_n": 5413,
+      "industry_backed_2yr_attrition_pct": 53.8,
+      "small_minus_industry_pp": 2.5,
+      "small_survivor_migrated_to_large_or_industry_pct": 47.45
+    }
+  },
+  "novelty_and_decomposition": {
+    "period_pre": "2020-2021",
+    "period_post": "2024-2026",
+    "novelty_pre_weighted": 0.37044,
+    "novelty_post_weighted": 0.3559,
+    "delta_novelty": -0.014542,
+    "composition_effect_total": 0.00099,
+    "behavioral_effect_total": -0.015532,
+    "composition_share_pct": -6.81,
+    "behavioral_share_pct": 106.81,
+    "by_resource_tier": {
+      "industry_backed": {
+        "share_pre_2020_2021_pct": 34.8,
+        "share_post_2024_2026_pct": 20.62,
+        "novelty_pre": 0.36794,
+        "novelty_post": 0.35566,
+        "composition_contrib": -0.05216,
+        "behavioral_contrib": -0.002533
+      },
+      "academia_large": {
+        "share_pre_2020_2021_pct": 9.67,
+        "share_post_2024_2026_pct": 31.29,
+        "novelty_pre": 0.37397,
+        "novelty_post": 0.35435,
+        "composition_contrib": 0.080857,
+        "behavioral_contrib": -0.006139
+      },
+      "academia_medium": {
+        "share_pre_2020_2021_pct": 23.57,
+        "share_post_2024_2026_pct": 26.51,
+        "novelty_pre": 0.37085,
+        "novelty_post": 0.35419,
+        "composition_contrib": 0.010889,
+        "behavioral_contrib": -0.004417
+      },
+      "academia_small": {
+        "share_pre_2020_2021_pct": 31.96,
+        "share_post_2024_2026_pct": 21.57,
+        "novelty_pre": 0.37178,
+        "novelty_post": 0.36046,
+        "composition_contrib": -0.038596,
+        "behavioral_contrib": -0.002443
+      }
+    }
+  }
+}

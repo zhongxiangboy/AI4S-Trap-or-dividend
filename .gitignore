@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.npy
+data/acl_master_2016_2026.csv
+data/acl_top_enriched_openalex.csv
+data/openalex_acl_top_works.jsonl
+downloads/
+.venv/
+.DS_Store
+Thumbs.db

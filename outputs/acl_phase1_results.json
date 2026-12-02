@@ -1,0 +1,396 @@
+{
+  "dataset_overview": {
+    "total_rows": 94026,
+    "top_venues_rows": 41790
+  },
+  "ml_environment": {
+    "torch": "1.13.1+cpu (cuda=False)",
+    "transformers": "4.30.2",
+    "sentence_transformers": "MISSING",
+    "sklearn": "1.0.2"
+  },
+  "exp1_stratification": {
+    "tier_evolution_2018_2026": {
+      "main_top": {
+        "2018": {
+          "count": 1342,
+          "small_pct": 52.38,
+          "medium_pct": 34.65,
+          "large_pct": 12.97,
+          "median_team_size": 3.0
+        },
+        "2019": {
+          "count": 1832,
+          "small_pct": 44.38,
+          "medium_pct": 37.61,
+          "large_pct": 18.01,
+          "median_team_size": 4.0
+        },
+        "2020": {
+          "count": 1605,
+          "small_pct": 38.88,
+          "medium_pct": 39.07,
+          "large_pct": 22.06,
+          "median_team_size": 4.0
+        },
+        "2021": {
+          "count": 2482,
+          "small_pct": 38.72,
+          "medium_pct": 36.58,
+          "large_pct": 24.7,
+          "median_team_size": 4.0
+        },
+        "2022": {
+          "count": 2094,
+          "small_pct": 34.24,
+          "medium_pct": 35.53,
+          "large_pct": 30.23,
+          "median_team_size": 4.0
+        },
+        "2023": {
+          "count": 2530,
+          "small_pct": 29.53,
+          "medium_pct": 37.55,
+          "large_pct": 32.92,
+          "median_team_size": 5.0
+        },
+        "2024": {
+          "count": 3129,
+          "small_pct": 26.27,
+          "medium_pct": 34.71,
+          "large_pct": 39.02,
+          "median_team_size": 5.0
+        },
+        "2025": {
+          "count": 3628,
+          "small_pct": 21.64,
+          "medium_pct": 29.93,
+          "large_pct": 48.43,
+          "median_team_size": 5.0
+        },
+        "2026": {
+          "count": 5595,
+          "small_pct": 21.27,
+          "medium_pct": 28.38,
+          "large_pct": 50.35,
+          "median_team_size": 6.0
+        }
+      },
+      "findings": {
+        "2018": {
+          "count": 8,
+          "small_pct": 12.5,
+          "medium_pct": 50.0,
+          "large_pct": 37.5,
+          "median_team_size": 5.0
+        },
+        "2019": {
+          "count": 8,
+          "small_pct": 12.5,
+          "medium_pct": 37.5,
+          "large_pct": 50.0,
+          "median_team_size": 6.5
+        },
+        "2020": {
+          "count": 459,
+          "small_pct": 33.77,
+          "medium_pct": 42.7,
+          "large_pct": 23.53,
+          "median_team_size": 4.0
+        },
+        "2021": {
+          "count": 901,
+          "small_pct": 36.96,
+          "medium_pct": 37.07,
+          "large_pct": 25.97,
+          "median_team_size": 4.0
+        },
+        "2022": {
+          "count": 1155,
+          "small_pct": 27.71,
+          "medium_pct": 39.05,
+          "large_pct": 33.25,
+          "median_team_size": 5.0
+        },
+        "2023": {
+          "count": 2219,
+          "small_pct": 32.36,
+          "medium_pct": 34.47,
+          "large_pct": 33.17,
+          "median_team_size": 4.0
+        },
+        "2024": {
+          "count": 2458,
+          "small_pct": 26.16,
+          "medium_pct": 32.59,
+          "large_pct": 41.25,
+          "median_team_size": 5.0
+        },
+        "2025": {
+          "count": 3297,
+          "small_pct": 21.75,
+          "medium_pct": 32.58,
+          "large_pct": 45.68,
+          "median_team_size": 5.0
+        },
+        "2026": {
+          "count": 5268,
+          "small_pct": 23.44,
+          "medium_pct": 29.33,
+          "large_pct": 47.23,
+          "median_team_size": 5.0
+        }
+      },
+      "workshop_other": {
+        "2018": {
+          "count": 3408,
+          "small_pct": 61.18,
+          "medium_pct": 27.85,
+          "large_pct": 10.97,
+          "median_team_size": 3.0
+        },
+        "2019": {
+          "count": 3103,
+          "small_pct": 61.13,
+          "medium_pct": 27.91,
+          "large_pct": 10.96,
+          "median_team_size": 3.0
+        },
+        "2020": {
+          "count": 5098,
+          "small_pct": 55.85,
+          "medium_pct": 29.78,
+          "large_pct": 14.38,
+          "median_team_size": 3.0
+        },
+        "2021": {
+          "count": 3613,
+          "small_pct": 58.4,
+          "medium_pct": 28.04,
+          "large_pct": 13.56,
+          "median_team_size": 3.0
+        },
+        "2022": {
+          "count": 5206,
+          "small_pct": 48.85,
+          "medium_pct": 31.44,
+          "large_pct": 19.71,
+          "median_team_size": 4.0
+        },
+        "2023": {
+          "count": 4187,
+          "small_pct": 53.14,
+          "medium_pct": 29.45,
+          "large_pct": 17.41,
+          "median_team_size": 3.0
+        },
+        "2024": {
+          "count": 6349,
+          "small_pct": 47.76,
+          "medium_pct": 31.67,
+          "large_pct": 20.57,
+          "median_team_size": 4.0
+        },
+        "2025": {
+          "count": 7772,
+          "small_pct": 45.87,
+          "medium_pct": 30.93,
+          "large_pct": 23.2,
+          "median_team_size": 4.0
+        },
+        "2026": {
+          "count": 7683,
+          "small_pct": 53.83,
+          "medium_pct": 27.27,
+          "large_pct": 18.9,
+          "median_team_size": 3.0
+        }
+      }
+    },
+    "top_venues_2023_2026_ai_signals_by_team": {
+      "small": {
+        "count": 6857,
+        "has_compute_heavy_pct": 28.15,
+        "has_open_llm_pct": 7.26,
+        "has_closed_api_pct": 5.7,
+        "has_prompt_eval_pct": 57.47
+      },
+      "medium": {
+        "count": 8895,
+        "has_compute_heavy_pct": 27.97,
+        "has_open_llm_pct": 8.2,
+        "has_closed_api_pct": 6.85,
+        "has_prompt_eval_pct": 61.99
+      },
+      "large": {
+        "count": 12372,
+        "has_compute_heavy_pct": 27.57,
+        "has_open_llm_pct": 9.97,
+        "has_closed_api_pct": 8.03,
+        "has_prompt_eval_pct": 67.2
+      }
+    }
+  },
+  "exp2_author_attrition": {
+    "2018": {
+      "small_only_authors": 906,
+      "small_only_2yr_attrition_pct": 30.13,
+      "with_large_authors": 983,
+      "with_large_2yr_attrition_pct": 28.18,
+      "gap_pp": 1.95
+    },
+    "2019": {
+      "small_only_authors": 1039,
+      "small_only_2yr_attrition_pct": 28.1,
+      "with_large_authors": 1660,
+      "with_large_2yr_attrition_pct": 26.69,
+      "gap_pp": 1.41
+    },
+    "2020": {
+      "small_only_authors": 997,
+      "small_only_2yr_attrition_pct": 28.99,
+      "with_large_authors": 2429,
+      "with_large_2yr_attrition_pct": 27.83,
+      "gap_pp": 1.16
+    },
+    "2021": {
+      "small_only_authors": 1455,
+      "small_only_2yr_attrition_pct": 34.5,
+      "with_large_authors": 4046,
+      "with_large_2yr_attrition_pct": 30.23,
+      "gap_pp": 4.27
+    },
+    "2022": {
+      "small_only_authors": 1224,
+      "small_only_2yr_attrition_pct": 29.98,
+      "with_large_authors": 4925,
+      "with_large_2yr_attrition_pct": 28.61,
+      "gap_pp": 1.37
+    },
+    "2023": {
+      "small_only_authors": 1629,
+      "small_only_2yr_attrition_pct": 35.97,
+      "with_large_authors": 7424,
+      "with_large_2yr_attrition_pct": 31.64,
+      "gap_pp": 4.33
+    },
+    "2024": {
+      "small_only_authors": 1714,
+      "small_only_2yr_attrition_pct": 36.64,
+      "with_large_authors": 10675,
+      "with_large_2yr_attrition_pct": 30.62,
+      "gap_pp": 6.02
+    }
+  },
+  "exp3_semantic_vitality": {
+    "2018": {
+      "n_papers_with_abs": 1341,
+      "epistemic_breadth": 0.81445,
+      "novelty_all": 0.41252,
+      "novelty_small": 0.40843,
+      "novelty_medium": 0.41233,
+      "novelty_large": 0.42911
+    },
+    "2019": {
+      "n_papers_with_abs": 1839,
+      "epistemic_breadth": 0.81996,
+      "novelty_all": 0.37641,
+      "novelty_small": 0.37277,
+      "novelty_medium": 0.37829,
+      "novelty_large": 0.38136
+    },
+    "2020": {
+      "n_papers_with_abs": 2064,
+      "epistemic_breadth": 0.82553,
+      "novelty_all": 0.3754,
+      "novelty_small": 0.3731,
+      "novelty_medium": 0.3752,
+      "novelty_large": 0.37964
+    },
+    "2021": {
+      "n_papers_with_abs": 2921,
+      "epistemic_breadth": 0.82661,
+      "novelty_all": 0.36709,
+      "novelty_small": 0.36952,
+      "novelty_medium": 0.36425,
+      "novelty_large": 0.3675
+    },
+    "2022": {
+      "n_papers_with_abs": 3241,
+      "epistemic_breadth": 0.82529,
+      "novelty_all": 0.36111,
+      "novelty_small": 0.35951,
+      "novelty_medium": 0.35904,
+      "novelty_large": 0.36518
+    },
+    "2023": {
+      "n_papers_with_abs": 4703,
+      "epistemic_breadth": 0.82273,
+      "novelty_all": 0.36766,
+      "novelty_small": 0.36798,
+      "novelty_medium": 0.36976,
+      "novelty_large": 0.365
+    },
+    "2024": {
+      "n_papers_with_abs": 5490,
+      "epistemic_breadth": 0.80451,
+      "novelty_all": 0.37353,
+      "novelty_small": 0.36583,
+      "novelty_medium": 0.37349,
+      "novelty_large": 0.37863
+    },
+    "2025": {
+      "n_papers_with_abs": 6903,
+      "epistemic_breadth": 0.79247,
+      "novelty_all": 0.34597,
+      "novelty_small": 0.3512,
+      "novelty_medium": 0.34604,
+      "novelty_large": 0.34369
+    },
+    "2026": {
+      "n_papers_with_abs": 10845,
+      "epistemic_breadth": 0.78666,
+      "novelty_all": 0.34573,
+      "novelty_small": 0.35552,
+      "novelty_medium": 0.34557,
+      "novelty_large": 0.34153
+    }
+  },
+  "exp4_kitagawa_decomposition": {
+    "period_pre": "2019-2021",
+    "period_post": "2024-2026",
+    "novelty_pre_weighted": 0.37211,
+    "novelty_post_weighted": 0.35508,
+    "delta_novelty": -0.017037,
+    "composition_effect_total": 0.000646,
+    "behavioral_effect_total": -0.017683,
+    "composition_share_of_delta_pct": -3.79,
+    "behavioral_share_of_delta_pct": 103.79,
+    "by_team_tier": {
+      "small": {
+        "share_pre_2019_2021": 39.79,
+        "share_post_2024_2026": 23.06,
+        "novelty_pre": 0.37152,
+        "novelty_post": 0.35819,
+        "composition_contrib": -0.062151,
+        "behavioral_contrib": -0.003073
+      },
+      "medium": {
+        "share_pre_2019_2021": 37.87,
+        "share_post_2024_2026": 30.67,
+        "novelty_pre": 0.3715,
+        "novelty_post": 0.35565,
+        "composition_contrib": -0.02672,
+        "behavioral_contrib": -0.004861
+      },
+      "large": {
+        "share_pre_2019_2021": 22.35,
+        "share_post_2024_2026": 46.27,
+        "novelty_pre": 0.37421,
+        "novelty_post": 0.35315,
+        "composition_contrib": 0.089518,
+        "behavioral_contrib": -0.009749
+      }
+    }
+  }
+}

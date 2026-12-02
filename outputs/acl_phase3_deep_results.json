@@ -1,0 +1,631 @@
+{
+  "module1_size_normalized_novelty": {
+    "pool_size_M": 1500,
+    "repeats_R": 20,
+    "yearly_norm_novelty_2018_2026": {
+      "2018": {
+        "n_papers": 1341,
+        "norm_novelty_all": 0.06673,
+        "norm_novelty_small": 0.06753,
+        "norm_novelty_medium": 0.06556,
+        "norm_novelty_large": 0.06673
+      },
+      "2019": {
+        "n_papers": 1839,
+        "norm_novelty_all": 0.06166,
+        "norm_novelty_small": 0.06204,
+        "norm_novelty_medium": 0.06164,
+        "norm_novelty_large": 0.06075
+      },
+      "2020": {
+        "n_papers": 2064,
+        "norm_novelty_all": 0.0608,
+        "norm_novelty_small": 0.06167,
+        "norm_novelty_medium": 0.0602,
+        "norm_novelty_large": 0.06037
+      },
+      "2021": {
+        "n_papers": 2921,
+        "norm_novelty_all": 0.0608,
+        "norm_novelty_small": 0.06197,
+        "norm_novelty_medium": 0.06068,
+        "norm_novelty_large": 0.0592
+      },
+      "2022": {
+        "n_papers": 3241,
+        "norm_novelty_all": 0.05961,
+        "norm_novelty_small": 0.06069,
+        "norm_novelty_medium": 0.05957,
+        "norm_novelty_large": 0.05855
+      },
+      "2023": {
+        "n_papers": 4703,
+        "norm_novelty_all": 0.06019,
+        "norm_novelty_small": 0.06154,
+        "norm_novelty_medium": 0.06028,
+        "norm_novelty_large": 0.05886
+      },
+      "2024": {
+        "n_papers": 5490,
+        "norm_novelty_all": 0.05959,
+        "norm_novelty_small": 0.061,
+        "norm_novelty_medium": 0.0595,
+        "norm_novelty_large": 0.05875
+      },
+      "2025": {
+        "n_papers": 6903,
+        "norm_novelty_all": 0.05799,
+        "norm_novelty_small": 0.05979,
+        "norm_novelty_medium": 0.05841,
+        "norm_novelty_large": 0.05689
+      },
+      "2026": {
+        "n_papers": 10845,
+        "norm_novelty_all": 0.05778,
+        "norm_novelty_small": 0.05905,
+        "norm_novelty_medium": 0.05817,
+        "norm_novelty_large": 0.05697
+      }
+    },
+    "top5_breakout_2024_2026": {
+      "industry_backed": {
+        "count": 3955,
+        "top5_hit_rate_pct": 3.19,
+        "lift_vs_5pct": 0.64,
+        "mean_norm_novelty": 0.05604
+      },
+      "academia_large": {
+        "count": 5996,
+        "top5_hit_rate_pct": 4.9,
+        "lift_vs_5pct": 0.98,
+        "mean_norm_novelty": 0.058
+      },
+      "academia_medium": {
+        "count": 5069,
+        "top5_hit_rate_pct": 5.46,
+        "lift_vs_5pct": 1.09,
+        "mean_norm_novelty": 0.05907
+      },
+      "academia_small": {
+        "count": 4138,
+        "top5_hit_rate_pct": 6.33,
+        "lift_vs_5pct": 1.27,
+        "mean_norm_novelty": 0.06026
+      }
+    },
+    "welch_t_test_2024_2026_small_vs_large": {
+      "n_group1": 4138,
+      "n_group2": 5996,
+      "mean_group1": 0.06026,
+      "mean_group2": 0.058,
+      "diff": 0.00226,
+      "t_stat": 9.348,
+      "p_value": 8.912449578155586e-21,
+      "cohens_d": 0.1888
+    },
+    "kitagawa_resource_2020_2021_vs_2024_2026": {
+      "n_pre": 4759,
+      "n_post": 19158,
+      "novelty_pre_weighted": 0.06073,
+      "novelty_post_weighted": 0.05837,
+      "delta_novelty": -0.00236,
+      "delta_novelty_95ci": [
+        -0.002783,
+        -0.001966
+      ],
+      "composition_effect": 0.000702,
+      "composition_effect_95ci": [
+        0.000408,
+        0.001001
+      ],
+      "behavioral_effect": -0.003062,
+      "behavioral_effect_95ci": [
+        -0.003599,
+        -0.002535
+      ],
+      "composition_share_pct": -29.75,
+      "behavioral_share_pct": 129.75,
+      "by_group": {
+        "industry_backed": {
+          "share_pre_pct": 34.88,
+          "share_post_pct": 20.64,
+          "novelty_pre": 0.05798,
+          "novelty_post": 0.05604,
+          "composition_contrib": -0.008255,
+          "behavioral_contrib": -0.0004
+        },
+        "academia_large": {
+          "share_pre_pct": 9.54,
+          "share_post_pct": 31.3,
+          "novelty_pre": 0.06278,
+          "novelty_post": 0.058,
+          "composition_contrib": 0.01366,
+          "behavioral_contrib": -0.001496
+        },
+        "academia_medium": {
+          "share_pre_pct": 23.49,
+          "share_post_pct": 26.46,
+          "novelty_pre": 0.0618,
+          "novelty_post": 0.05907,
+          "composition_contrib": 0.001833,
+          "behavioral_contrib": -0.000721
+        },
+        "academia_small": {
+          "share_pre_pct": 32.09,
+          "share_post_pct": 21.6,
+          "novelty_pre": 0.06233,
+          "novelty_post": 0.06026,
+          "composition_contrib": -0.006536,
+          "behavioral_contrib": -0.000446
+        }
+      }
+    },
+    "kitagawa_team_2019_2021_vs_2024_2026": {
+      "n_pre": 6824,
+      "n_post": 23238,
+      "novelty_pre_weighted": 0.06103,
+      "novelty_post_weighted": 0.05827,
+      "delta_novelty": -0.002761,
+      "delta_novelty_95ci": [
+        -0.003137,
+        -0.002436
+      ],
+      "composition_effect": -0.000401,
+      "composition_effect_95ci": [
+        -0.00058,
+        -0.000204
+      ],
+      "behavioral_effect": -0.00236,
+      "behavioral_effect_95ci": [
+        -0.00277,
+        -0.001982
+      ],
+      "composition_share_pct": 14.51,
+      "behavioral_share_pct": 85.49,
+      "by_group": {
+        "small": {
+          "share_pre_pct": 39.79,
+          "share_post_pct": 23.06,
+          "novelty_pre": 0.0619,
+          "novelty_post": 0.05978,
+          "composition_contrib": -0.010356,
+          "behavioral_contrib": -0.000489
+        },
+        "medium": {
+          "share_pre_pct": 37.87,
+          "share_post_pct": 30.67,
+          "novelty_pre": 0.06078,
+          "novelty_post": 0.05859,
+          "composition_contrib": -0.004372,
+          "behavioral_contrib": -0.000674
+        },
+        "large": {
+          "share_pre_pct": 22.35,
+          "share_post_pct": 46.27,
+          "novelty_pre": 0.05989,
+          "novelty_post": 0.05731,
+          "composition_contrib": 0.014327,
+          "behavioral_contrib": -0.001197
+        }
+      }
+    }
+  },
+  "module2_topic_collapse": {
+    "n_topics": 40,
+    "yearly_topic_concentration_2018_2026": {
+      "2018": {
+        "n_papers": 1341,
+        "shannon_entropy": 3.2941,
+        "normalized_entropy": 0.893,
+        "hhi": 0.04557,
+        "top5_topic_share_pct": 35.2
+      },
+      "2019": {
+        "n_papers": 1839,
+        "shannon_entropy": 3.3394,
+        "normalized_entropy": 0.9053,
+        "hhi": 0.04268,
+        "top5_topic_share_pct": 32.79
+      },
+      "2020": {
+        "n_papers": 2064,
+        "shannon_entropy": 3.432,
+        "normalized_entropy": 0.9304,
+        "hhi": 0.03886,
+        "top5_topic_share_pct": 31.83
+      },
+      "2021": {
+        "n_papers": 2921,
+        "shannon_entropy": 3.476,
+        "normalized_entropy": 0.9423,
+        "hhi": 0.03549,
+        "top5_topic_share_pct": 27.56
+      },
+      "2022": {
+        "n_papers": 3241,
+        "shannon_entropy": 3.4993,
+        "normalized_entropy": 0.9486,
+        "hhi": 0.03439,
+        "top5_topic_share_pct": 26.75
+      },
+      "2023": {
+        "n_papers": 4703,
+        "shannon_entropy": 3.557,
+        "normalized_entropy": 0.9642,
+        "hhi": 0.03149,
+        "top5_topic_share_pct": 24.24
+      },
+      "2024": {
+        "n_papers": 5490,
+        "shannon_entropy": 3.5756,
+        "normalized_entropy": 0.9693,
+        "hhi": 0.03105,
+        "top5_topic_share_pct": 23.77
+      },
+      "2025": {
+        "n_papers": 6903,
+        "shannon_entropy": 3.5269,
+        "normalized_entropy": 0.9561,
+        "hhi": 0.03318,
+        "top5_topic_share_pct": 26.35
+      },
+      "2026": {
+        "n_papers": 10845,
+        "shannon_entropy": 3.4262,
+        "normalized_entropy": 0.9288,
+        "hhi": 0.0387,
+        "top5_topic_share_pct": 31.61
+      }
+    },
+    "top5_fastest_growing_topics": [
+      {
+        "topic_id": 38,
+        "keywords": "reasoning, mathematical, cot, llms, math, problems",
+        "share_2020_2021_pct": 0.88,
+        "share_2024_2026_pct": 5.86,
+        "change_pp": 4.98
+      },
+      {
+        "topic_id": 2,
+        "keywords": "agents, agent, memory, planning, tool, multi-agent",
+        "share_2020_2021_pct": 0.12,
+        "share_2024_2026_pct": 4.87,
+        "change_pp": 4.75
+      },
+      {
+        "topic_id": 39,
+        "keywords": "reward, reinforcement, policy, reasoning, rewards, optimization",
+        "share_2020_2021_pct": 0.32,
+        "share_2024_2026_pct": 3.98,
+        "change_pp": 3.66
+      },
+      {
+        "topic_id": 18,
+        "keywords": "prompt, llms, instruction, prompts, instructions, in-context",
+        "share_2020_2021_pct": 1.0,
+        "share_2024_2026_pct": 4.45,
+        "change_pp": 3.45
+      },
+      {
+        "topic_id": 21,
+        "keywords": "attacks, attack, adversarial, safety, privacy, jailbreak",
+        "share_2020_2021_pct": 1.91,
+        "share_2024_2026_pct": 5.17,
+        "change_pp": 3.27
+      }
+    ],
+    "top5_fastest_shrinking_topics": [
+      {
+        "topic_id": 0,
+        "keywords": "dialogue, dialog, conversation, conversational, response, dialogues",
+        "share_2020_2021_pct": 7.28,
+        "share_2024_2026_pct": 2.27,
+        "change_pp": -5.01
+      },
+      {
+        "topic_id": 17,
+        "keywords": "translation, machine, nmt, neural, multilingual, bleu",
+        "share_2020_2021_pct": 5.82,
+        "share_2024_2026_pct": 1.04,
+        "change_pp": -4.78
+      },
+      {
+        "topic_id": 37,
+        "keywords": "parsing, dependency, parser, semantic, syntactic, parsers",
+        "share_2020_2021_pct": 5.12,
+        "share_2024_2026_pct": 0.54,
+        "change_pp": -4.57
+      },
+      {
+        "topic_id": 10,
+        "keywords": "entity, ner, named, entities, recognition, linking",
+        "share_2020_2021_pct": 4.29,
+        "share_2024_2026_pct": 0.82,
+        "change_pp": -3.48
+      },
+      {
+        "topic_id": 20,
+        "keywords": "word, embeddings, embedding, semantic, sentence, similarity",
+        "share_2020_2021_pct": 4.35,
+        "share_2024_2026_pct": 0.92,
+        "change_pp": -3.43
+      }
+    ],
+    "resource_tier_topic_allocation_2024_2026": {
+      "industry_backed": {
+        "count": 3955,
+        "in_top5_hot_topics_pct": 30.27,
+        "in_longtail20_topics_pct": 19.67
+      },
+      "academia_large": {
+        "count": 5996,
+        "in_top5_hot_topics_pct": 26.55,
+        "in_longtail20_topics_pct": 24.4
+      },
+      "academia_medium": {
+        "count": 5069,
+        "in_top5_hot_topics_pct": 23.08,
+        "in_longtail20_topics_pct": 31.43
+      },
+      "academia_small": {
+        "count": 4138,
+        "in_top5_hot_topics_pct": 19.09,
+        "in_longtail20_topics_pct": 38.67
+      }
+    }
+  },
+  "module3_within_author_fe": {
+    "reference_group": "academia_small",
+    "model_2a_norm_novelty_2020_2026": {
+      "n_obs": 86676,
+      "n_authors": 15176,
+      "within_r2": 0.2893,
+      "coefficients": {
+        "rt_academia_medium": {
+          "coef": -7e-05,
+          "se_cluster": 0.00013,
+          "t": -0.563,
+          "p": 0.5732767601494335
+        },
+        "rt_academia_large": {
+          "coef": -0.00031,
+          "se_cluster": 0.00014,
+          "t": -2.279,
+          "p": 0.022680335933994867
+        },
+        "rt_industry_backed": {
+          "coef": -0.00078,
+          "se_cluster": 0.00014,
+          "t": -5.515,
+          "p": 3.4822667362374006e-08
+        }
+      }
+    },
+    "model_2b_log1p_fwci_2020_2025": {
+      "n_obs": 69346,
+      "n_authors": 11608,
+      "within_r2": 0.1177,
+      "coefficients": {
+        "rt_academia_medium": {
+          "coef": 0.09107,
+          "se_cluster": 0.01199,
+          "t": 7.594,
+          "p": 3.1053948991656944e-14
+        },
+        "rt_academia_large": {
+          "coef": 0.28977,
+          "se_cluster": 0.01402,
+          "t": 20.674,
+          "p": 5.8917828635350985e-95
+        },
+        "rt_industry_backed": {
+          "coef": 0.25295,
+          "se_cluster": 0.01407,
+          "t": 17.974,
+          "p": 3.1078653245554614e-72
+        }
+      }
+    }
+  },
+  "module4_paper_regressions": {
+    "reference_group": "academia_small",
+    "model_4a_z_novelty_2020_2026": {
+      "n_obs": 31594,
+      "n_params": 55,
+      "r2": 0.3636,
+      "adj_r2": 0.3625,
+      "coefficients": {
+        "rt_academia_medium": {
+          "coef": -0.04597,
+          "se_hc3": 0.01293,
+          "t": -3.554,
+          "p": 0.00037927404227791855
+        },
+        "rt_academia_large": {
+          "coef": -0.09612,
+          "se_hc3": 0.01356,
+          "t": -7.087,
+          "p": 1.3688440962127588e-12
+        },
+        "rt_industry_backed": {
+          "coef": -0.16514,
+          "se_hc3": 0.01311,
+          "t": -12.6,
+          "p": 2.1021156369228133e-36
+        },
+        "has_funding": {
+          "coef": -0.03851,
+          "se_hc3": 0.00966,
+          "t": -3.986,
+          "p": 6.730538876988336e-05
+        },
+        "has_closed_api": {
+          "coef": -0.05049,
+          "se_hc3": 0.01893,
+          "t": -2.668,
+          "p": 0.00763916716823968
+        },
+        "has_open_llm": {
+          "coef": -0.09054,
+          "se_hc3": 0.01759,
+          "t": -5.146,
+          "p": 2.6614510507047845e-07
+        },
+        "has_compute_heavy": {
+          "coef": -0.20223,
+          "se_hc3": 0.0099,
+          "t": -20.434,
+          "p": 8.330813070017783e-93
+        },
+        "has_prompt_eval": {
+          "coef": -0.19065,
+          "se_hc3": 0.00961,
+          "t": -19.846,
+          "p": 1.2030520023353044e-87
+        }
+      }
+    },
+    "model_4b_log_fwci_2020_2025": {
+      "n_obs": 23702,
+      "n_params": 55,
+      "r2": 0.1544,
+      "adj_r2": 0.1525,
+      "coefficients": {
+        "z_novelty": {
+          "coef": -0.01331,
+          "se_hc3": 0.007,
+          "t": -1.902,
+          "p": 0.0571193183899291
+        },
+        "rt_academia_medium": {
+          "coef": 0.10922,
+          "se_hc3": 0.01449,
+          "t": 7.535,
+          "p": 4.8681484200305584e-14
+        },
+        "rt_academia_large": {
+          "coef": 0.30862,
+          "se_hc3": 0.01675,
+          "t": 18.423,
+          "p": 8.643900765981173e-76
+        },
+        "rt_industry_backed": {
+          "coef": 0.19728,
+          "se_hc3": 0.01472,
+          "t": 13.4,
+          "p": 6.069308254204642e-41
+        },
+        "has_funding": {
+          "coef": 0.01948,
+          "se_hc3": 0.01154,
+          "t": 1.687,
+          "p": 0.0915153200555598
+        },
+        "has_closed_api": {
+          "coef": 0.25818,
+          "se_hc3": 0.02941,
+          "t": 8.78,
+          "p": 1.635645252571358e-18
+        },
+        "has_open_llm": {
+          "coef": 0.08729,
+          "se_hc3": 0.02929,
+          "t": 2.98,
+          "p": 0.0028830661178492175
+        },
+        "has_compute_heavy": {
+          "coef": 0.04102,
+          "se_hc3": 0.01205,
+          "t": 3.403,
+          "p": 0.0006656185955955931
+        },
+        "has_prompt_eval": {
+          "coef": 0.14342,
+          "se_hc3": 0.01108,
+          "t": 12.942,
+          "p": 2.5955322461328554e-38
+        }
+      }
+    },
+    "model_4c_log_fwci_interactions_2020_2025": {
+      "n_obs": 23702,
+      "n_params": 58,
+      "r2": 0.1564,
+      "adj_r2": 0.1544,
+      "coefficients": {
+        "z_novelty": {
+          "coef": -0.04972,
+          "se_hc3": 0.0107,
+          "t": -4.647,
+          "p": 3.3669288985944434e-06
+        },
+        "rt_academia_medium": {
+          "coef": 0.10983,
+          "se_hc3": 0.01448,
+          "t": 7.585,
+          "p": 3.329411575856475e-14
+        },
+        "rt_academia_large": {
+          "coef": 0.31081,
+          "se_hc3": 0.01663,
+          "t": 18.684,
+          "p": 6.660574741095028e-78
+        },
+        "rt_industry_backed": {
+          "coef": 0.19201,
+          "se_hc3": 0.01488,
+          "t": 12.908,
+          "p": 4.075518945972852e-38
+        },
+        "has_funding": {
+          "coef": 0.0205,
+          "se_hc3": 0.01153,
+          "t": 1.778,
+          "p": 0.0754010194630306
+        },
+        "has_closed_api": {
+          "coef": 0.25938,
+          "se_hc3": 0.02941,
+          "t": 8.821,
+          "p": 1.1387144494896128e-18
+        },
+        "has_open_llm": {
+          "coef": 0.09436,
+          "se_hc3": 0.02932,
+          "t": 3.218,
+          "p": 0.0012914348165266123
+        },
+        "has_compute_heavy": {
+          "coef": 0.03864,
+          "se_hc3": 0.01203,
+          "t": 3.211,
+          "p": 0.001322160613312936
+        },
+        "has_prompt_eval": {
+          "coef": 0.14338,
+          "se_hc3": 0.01107,
+          "t": 12.957,
+          "p": 2.1434245700277915e-38
+        },
+        "z_nov_x_post2023": {
+          "coef": 0.0743,
+          "se_hc3": 0.01159,
+          "t": 6.413,
+          "p": 1.4271444805447212e-10
+        },
+        "z_nov_x_acad_large": {
+          "coef": -0.00674,
+          "se_hc3": 0.01505,
+          "t": -0.448,
+          "p": 0.6540520870362729
+        },
+        "z_nov_x_industry": {
+          "coef": -0.03961,
+          "se_hc3": 0.01335,
+          "t": -2.968,
+          "p": 0.002996547678013565
+        }
+      }
+    }
+  }
+}

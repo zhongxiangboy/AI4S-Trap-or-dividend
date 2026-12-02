@@ -1,0 +1,330 @@
+{
+  "model": "allenai/specter2_base",
+  "total_encoded_papers": 40312,
+  "yearly_breadth_2018_2026": {
+    "2018": {
+      "n_papers": 1341,
+      "exact_pairwise_breadth": 0.13721,
+      "mean_dist_to_centroid": 0.07108
+    },
+    "2019": {
+      "n_papers": 1839,
+      "exact_pairwise_breadth": 0.13566,
+      "mean_dist_to_centroid": 0.07026
+    },
+    "2020": {
+      "n_papers": 2064,
+      "exact_pairwise_breadth": 0.13304,
+      "mean_dist_to_centroid": 0.06886
+    },
+    "2021": {
+      "n_papers": 2921,
+      "exact_pairwise_breadth": 0.13392,
+      "mean_dist_to_centroid": 0.06934
+    },
+    "2022": {
+      "n_papers": 3241,
+      "exact_pairwise_breadth": 0.13102,
+      "mean_dist_to_centroid": 0.06779
+    },
+    "2023": {
+      "n_papers": 4703,
+      "exact_pairwise_breadth": 0.13037,
+      "mean_dist_to_centroid": 0.06744
+    },
+    "2024": {
+      "n_papers": 5490,
+      "exact_pairwise_breadth": 0.12342,
+      "mean_dist_to_centroid": 0.06373
+    },
+    "2025": {
+      "n_papers": 6903,
+      "exact_pairwise_breadth": 0.12252,
+      "mean_dist_to_centroid": 0.06325
+    },
+    "2026": {
+      "n_papers": 10845,
+      "exact_pairwise_breadth": 0.12156,
+      "mean_dist_to_centroid": 0.06274
+    }
+  },
+  "yearly_novelty_by_team_2018_2026": {
+    "2018": {
+      "n_papers": 1341,
+      "novelty_all": 0.06673,
+      "novelty_small": 0.06753,
+      "novelty_medium": 0.06556,
+      "novelty_large": 0.06673
+    },
+    "2019": {
+      "n_papers": 1839,
+      "novelty_all": 0.05825,
+      "novelty_small": 0.05869,
+      "novelty_medium": 0.05819,
+      "novelty_large": 0.05729
+    },
+    "2020": {
+      "n_papers": 2064,
+      "novelty_all": 0.05491,
+      "novelty_small": 0.05576,
+      "novelty_medium": 0.05437,
+      "novelty_large": 0.05445
+    },
+    "2021": {
+      "n_papers": 2921,
+      "novelty_all": 0.05345,
+      "novelty_small": 0.05479,
+      "novelty_medium": 0.05311,
+      "novelty_large": 0.05188
+    },
+    "2022": {
+      "n_papers": 3241,
+      "novelty_all": 0.05068,
+      "novelty_small": 0.05198,
+      "novelty_medium": 0.05049,
+      "novelty_large": 0.04958
+    },
+    "2023": {
+      "n_papers": 4703,
+      "novelty_all": 0.05011,
+      "novelty_small": 0.05149,
+      "novelty_medium": 0.04996,
+      "novelty_large": 0.04899
+    },
+    "2024": {
+      "n_papers": 5490,
+      "novelty_all": 0.04854,
+      "novelty_small": 0.0496,
+      "novelty_medium": 0.04854,
+      "novelty_large": 0.04784
+    },
+    "2025": {
+      "n_papers": 6903,
+      "novelty_all": 0.04586,
+      "novelty_small": 0.04757,
+      "novelty_medium": 0.0461,
+      "novelty_large": 0.04492
+    },
+    "2026": {
+      "n_papers": 10845,
+      "novelty_all": 0.04552,
+      "novelty_small": 0.04682,
+      "novelty_medium": 0.04583,
+      "novelty_large": 0.04475
+    }
+  },
+  "yearly_novelty_by_resource_2020_2026": {
+    "2020": {
+      "industry_backed": 0.0523,
+      "academia_large": 0.05764,
+      "academia_medium": 0.05548,
+      "academia_small": 0.05617
+    },
+    "2021": {
+      "industry_backed": 0.05089,
+      "academia_large": 0.05478,
+      "academia_medium": 0.05424,
+      "academia_small": 0.05518
+    },
+    "2022": {
+      "industry_backed": 0.04792,
+      "academia_large": 0.05188,
+      "academia_medium": 0.05173,
+      "academia_small": 0.05247
+    },
+    "2023": {
+      "industry_backed": 0.04717,
+      "academia_large": 0.05089,
+      "academia_medium": 0.05081,
+      "academia_small": 0.05183
+    },
+    "2024": {
+      "industry_backed": 0.04663,
+      "academia_large": 0.04819,
+      "academia_medium": 0.04885,
+      "academia_small": 0.04984
+    },
+    "2025": {
+      "industry_backed": 0.04369,
+      "academia_large": 0.04529,
+      "academia_medium": 0.04607,
+      "academia_small": 0.04783
+    },
+    "2026": {
+      "industry_backed": 0.04445,
+      "academia_large": 0.04541,
+      "academia_medium": 0.0465,
+      "academia_small": 0.04737
+    }
+  },
+  "top5_breakout_by_resource": {
+    "2020_2022": {
+      "industry_backed": {
+        "count": 2738,
+        "top5_hit_rate_pct": 2.99,
+        "lift_vs_5pct": 0.6,
+        "mean_novelty": 0.05008
+      },
+      "academia_large": {
+        "count": 863,
+        "top5_hit_rate_pct": 6.26,
+        "lift_vs_5pct": 1.25,
+        "mean_novelty": 0.05396
+      },
+      "academia_medium": {
+        "count": 1911,
+        "top5_hit_rate_pct": 5.91,
+        "lift_vs_5pct": 1.18,
+        "mean_novelty": 0.0535
+      },
+      "academia_small": {
+        "count": 2380,
+        "top5_hit_rate_pct": 6.18,
+        "lift_vs_5pct": 1.24,
+        "mean_novelty": 0.05446
+      }
+    },
+    "2024_2026": {
+      "industry_backed": {
+        "count": 3955,
+        "top5_hit_rate_pct": 3.49,
+        "lift_vs_5pct": 0.7,
+        "mean_novelty": 0.04482
+      },
+      "academia_large": {
+        "count": 5996,
+        "top5_hit_rate_pct": 4.59,
+        "lift_vs_5pct": 0.92,
+        "mean_novelty": 0.04597
+      },
+      "academia_medium": {
+        "count": 5069,
+        "top5_hit_rate_pct": 5.37,
+        "lift_vs_5pct": 1.07,
+        "mean_novelty": 0.047
+      },
+      "academia_small": {
+        "count": 4138,
+        "top5_hit_rate_pct": 6.62,
+        "lift_vs_5pct": 1.32,
+        "mean_novelty": 0.04824
+      }
+    }
+  },
+  "welch_t_test_2024_2026_academia_small_vs_large": {
+    "n_group1": 4138,
+    "n_group2": 5996,
+    "mean_group1": 0.04824,
+    "mean_group2": 0.04597,
+    "diff": 0.00227,
+    "t_stat": 10.375,
+    "p_value": 4.503614253331787e-25,
+    "cohens_d": 0.2106
+  },
+  "kitagawa_resource_2020_2021_vs_2024_2026": {
+    "n_pre": 4759,
+    "n_post": 19158,
+    "novelty_pre_weighted": 0.05398,
+    "novelty_post_weighted": 0.0465,
+    "delta_novelty": -0.00748,
+    "delta_novelty_95ci": [
+      -0.007887,
+      -0.007097
+    ],
+    "composition_effect": 0.000615,
+    "composition_effect_95ci": [
+      0.000313,
+      0.000897
+    ],
+    "behavioral_effect": -0.008095,
+    "behavioral_effect_95ci": [
+      -0.008608,
+      -0.007583
+    ],
+    "composition_share_pct": -8.22,
+    "behavioral_share_pct": 108.22,
+    "by_group": {
+      "industry_backed": {
+        "share_pre_pct": 34.88,
+        "share_post_pct": 20.64,
+        "novelty_pre": 0.05148,
+        "novelty_post": 0.04482,
+        "composition_contrib": -0.007329,
+        "behavioral_contrib": -0.001375
+      },
+      "academia_large": {
+        "share_pre_pct": 9.54,
+        "share_post_pct": 31.3,
+        "novelty_pre": 0.05583,
+        "novelty_post": 0.04597,
+        "composition_contrib": 0.012147,
+        "behavioral_contrib": -0.003084
+      },
+      "academia_medium": {
+        "share_pre_pct": 23.49,
+        "share_post_pct": 26.46,
+        "novelty_pre": 0.05476,
+        "novelty_post": 0.047,
+        "composition_contrib": 0.001624,
+        "behavioral_contrib": -0.002052
+      },
+      "academia_small": {
+        "share_pre_pct": 32.09,
+        "share_post_pct": 21.6,
+        "novelty_pre": 0.05557,
+        "novelty_post": 0.04824,
+        "composition_contrib": -0.005828,
+        "behavioral_contrib": -0.001583
+      }
+    }
+  },
+  "kitagawa_team_2019_2021_vs_2024_2026": {
+    "n_pre": 6824,
+    "n_post": 23238,
+    "novelty_pre_weighted": 0.05519,
+    "novelty_post_weighted": 0.04634,
+    "delta_novelty": -0.008851,
+    "delta_novelty_95ci": [
+      -0.009228,
+      -0.008543
+    ],
+    "composition_effect": -0.000474,
+    "composition_effect_95ci": [
+      -0.000659,
+      -0.000278
+    ],
+    "behavioral_effect": -0.008377,
+    "behavioral_effect_95ci": [
+      -0.008772,
+      -0.008008
+    ],
+    "composition_share_pct": 5.36,
+    "behavioral_share_pct": 94.64,
+    "by_group": {
+      "small": {
+        "share_pre_pct": 39.79,
+        "share_post_pct": 23.06,
+        "novelty_pre": 0.05624,
+        "novelty_post": 0.04778,
+        "composition_contrib": -0.009408,
+        "behavioral_contrib": -0.00195
+      },
+      "medium": {
+        "share_pre_pct": 37.87,
+        "share_post_pct": 30.67,
+        "novelty_pre": 0.05487,
+        "novelty_post": 0.04661,
+        "composition_contrib": -0.003947,
+        "behavioral_contrib": -0.002534
+      },
+      "large": {
+        "share_pre_pct": 22.35,
+        "share_post_pct": 46.27,
+        "novelty_pre": 0.05385,
+        "novelty_post": 0.04543,
+        "composition_contrib": 0.012881,
+        "behavioral_contrib": -0.003892
+      }
+    }
+  }
+}

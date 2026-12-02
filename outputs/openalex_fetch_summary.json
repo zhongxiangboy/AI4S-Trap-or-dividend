@@ -1,0 +1,7 @@
+{
+  "top_venues_rows": 41790,
+  "rows_with_doi": 41510,
+  "oa_matched_rows": 34788,
+  "match_rate_of_doi_pct": 83.81,
+  "enriched_csv_path": "data/acl_top_enriched_openalex.csv"
+}

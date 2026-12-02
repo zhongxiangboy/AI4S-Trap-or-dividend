@@ -1,0 +1,54 @@
+{
+  "definition": "Authors last seen in ACL top venues in 2020-2023 (absent 2024-2026); true_academic_exit = 0 global OpenAlex works in [ly+1, ly+2].",
+  "by_last_resource_tier": {
+    "academia_small": {
+      "sampled": 1000,
+      "oa_matched": 1000,
+      "true_academic_exit_n": 205,
+      "true_academic_exit_pct": 20.5,
+      "venue_migrated_n": 795,
+      "venue_migrated_pct": 79.5,
+      "median_total_works_count": 23.0,
+      "early_career_le5_works_pct": 14.5,
+      "migrated_median_2yr_global_works": 6.0
+    },
+    "academia_large": {
+      "sampled": 1000,
+      "oa_matched": 1000,
+      "true_academic_exit_n": 196,
+      "true_academic_exit_pct": 19.6,
+      "venue_migrated_n": 804,
+      "venue_migrated_pct": 80.4,
+      "median_total_works_count": 27.0,
+      "early_career_le5_works_pct": 15.4,
+      "migrated_median_2yr_global_works": 6.5
+    },
+    "industry_backed": {
+      "sampled": 1000,
+      "oa_matched": 1000,
+      "true_academic_exit_n": 195,
+      "true_academic_exit_pct": 19.5,
+      "venue_migrated_n": 805,
+      "venue_migrated_pct": 80.5,
+      "median_total_works_count": 33.0,
+      "early_career_le5_works_pct": 13.1,
+      "migrated_median_2yr_global_works": 6.0
+    }
+  },
+  "two_proportion_z_tests_true_exit": {
+    "small_vs_large": {
+      "p1_pct": 20.5,
+      "p2_pct": 19.6,
+      "diff_pp": 0.9,
+      "z": 0.503,
+      "p_value": 0.6152141110670487
+    },
+    "small_vs_industry": {
+      "p1_pct": 20.5,
+      "p2_pct": 19.5,
+      "diff_pp": 1.0,
+      "z": 0.559,
+      "p_value": 0.5761501220305797
+    }
+  }
+}

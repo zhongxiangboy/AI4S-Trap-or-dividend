@@ -1,0 +1,69 @@
+{
+  "sample_per_year_target": 450,
+  "resampling_M": 300,
+  "yearly_refs": {
+    "2018": {
+      "n_papers_with_refs": 448,
+      "mean_refs_per_paper": 29.5,
+      "resampled_ref_entropy": 8.188,
+      "resampled_top50_cr_pct": 12.56,
+      "resampled_ref_hhi": 0.000738
+    },
+    "2019": {
+      "n_papers_with_refs": 450,
+      "mean_refs_per_paper": 30.81,
+      "resampled_ref_entropy": 8.193,
+      "resampled_top50_cr_pct": 13.19,
+      "resampled_ref_hhi": 0.000807
+    },
+    "2020": {
+      "n_papers_with_refs": 450,
+      "mean_refs_per_paper": 35.63,
+      "resampled_ref_entropy": 8.3468,
+      "resampled_top50_cr_pct": 12.2,
+      "resampled_ref_hhi": 0.000737
+    },
+    "2021": {
+      "n_papers_with_refs": 450,
+      "mean_refs_per_paper": 37.98,
+      "resampled_ref_entropy": 8.4899,
+      "resampled_top50_cr_pct": 10.99,
+      "resampled_ref_hhi": 0.000643
+    },
+    "2022": {
+      "n_papers_with_refs": 449,
+      "mean_refs_per_paper": 41.27,
+      "resampled_ref_entropy": 8.5412,
+      "resampled_top50_cr_pct": 10.63,
+      "resampled_ref_hhi": 0.000611
+    },
+    "2023": {
+      "n_papers_with_refs": 447,
+      "mean_refs_per_paper": 41.79,
+      "resampled_ref_entropy": 8.702,
+      "resampled_top50_cr_pct": 9.87,
+      "resampled_ref_hhi": 0.000472
+    },
+    "2024": {
+      "n_papers_with_refs": 448,
+      "mean_refs_per_paper": 46.4,
+      "resampled_ref_entropy": 8.7513,
+      "resampled_top50_cr_pct": 9.6,
+      "resampled_ref_hhi": 0.000418
+    },
+    "2025": {
+      "n_papers_with_refs": 443,
+      "mean_refs_per_paper": 42.34,
+      "resampled_ref_entropy": 8.7046,
+      "resampled_top50_cr_pct": 10.04,
+      "resampled_ref_hhi": 0.000435
+    },
+    "2026": {
+      "n_papers_with_refs": 439,
+      "mean_refs_per_paper": 39.43,
+      "resampled_ref_entropy": 8.7269,
+      "resampled_top50_cr_pct": 9.58,
+      "resampled_ref_hhi": 0.00041
+    }
+  }
+}
