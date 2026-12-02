@@ -1,6 +1,6 @@
 # The Industrialization Trap of AI Science: How Academic Mega-Teams Win Citations While Eroding Epistemic Vitality
 
-Reproduction repository (datasets, analysis pipeline, aggregated empirical outputs, and publication figures) for the study investigating organizational consolidation, researcher mobility, and epistemic vitality in flagship NLP publishing (ACL Anthology, 2016–2026).
+Reproduction repository (`https://github.com/zhongxiangboy/AI4S-Trap-or-dividend`) containing datasets, analysis pipeline, aggregated empirical outputs, and publication figures for the study investigating organizational consolidation, researcher mobility, and epistemic vitality in flagship NLP publishing (ACL Anthology, 2016–2026).
 
 *(Anonymized for double-blind peer review.)*
 
@@ -44,7 +44,11 @@ Reproduction repository (datasets, analysis pipeline, aggregated empirical outpu
    python scripts/analyze_acl_phase4_style_cox.py
    python scripts/analyze_acl_uzzi_refs.py
 
-   # Regenerate all 4 publication figures
+   # Phase 5 comprehensive robustness checks (R1-R10, including SPECTER2 proximity adapter)
+   python scripts/analyze_acl_phase5_robustness.py
+   python scripts/verify_specter2_proximity_adapter.py
+
+   # Regenerate all 10 publication figures
    python scripts/plot_ipm_figures.py
    ```
 

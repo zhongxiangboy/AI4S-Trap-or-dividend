@@ -1,0 +1,34 @@
+{
+  "n_encoded": 40312,
+  "exact_breadth_2018_2026": {
+    "2018": 0.14019,
+    "2019": 0.13888,
+    "2020": 0.13779,
+    "2021": 0.13957,
+    "2022": 0.13763,
+    "2023": 0.13814,
+    "2024": 0.13361,
+    "2025": 0.13429,
+    "2026": 0.1353
+  },
+  "corr_with_specter2_base_novelty": {
+    "pearson_r": 0.8996,
+    "spearman_r": 0.88955
+  },
+  "top5_hit_rates_2024_2026_pct": {
+    "academia_small": 6.11,
+    "academia_medium": 5.41,
+    "academia_large": 4.95,
+    "industry_backed": 3.41
+  },
+  "welch_small_vs_large_2024_2026": {
+    "n_group1": 4138,
+    "n_group2": 5996,
+    "mean_group1": 0.0721,
+    "mean_group2": 0.07043,
+    "diff": 0.00167,
+    "t_stat": 6.765,
+    "p_value": 1.3353094125040086e-11,
+    "cohens_d": 0.1365
+  }
+}

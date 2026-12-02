@@ -123,43 +123,51 @@
     "recent_2023_2026_by_resource_tier": {
       "industry_backed": {
         "count": 5266,
+        "fwci_window": "2023-2025",
+        "fwci_count": 3700,
         "has_compute_heavy_pct": 31.48,
         "has_open_llm_pct": 8.81,
         "has_closed_api_pct": 7.52,
         "has_prompt_eval_pct": 64.19,
-        "mean_fwci": 4.979,
-        "median_fwci": 1.499,
-        "mean_citations": 41.47
+        "mean_fwci": 5.13,
+        "median_fwci": 1.599,
+        "mean_citations": 55.53
       },
       "academia_large": {
         "count": 6824,
+        "fwci_window": "2023-2025",
+        "fwci_count": 4133,
         "has_compute_heavy_pct": 26.42,
         "has_open_llm_pct": 10.23,
         "has_closed_api_pct": 8.59,
         "has_prompt_eval_pct": 66.63,
-        "mean_fwci": 6.34,
-        "median_fwci": 1.76,
-        "mean_citations": 37.42
+        "mean_fwci": 7.351,
+        "median_fwci": 2.151,
+        "mean_citations": 57.49
       },
       "academia_medium": {
         "count": 6342,
+        "fwci_window": "2023-2025",
+        "fwci_count": 4357,
         "has_compute_heavy_pct": 27.45,
         "has_open_llm_pct": 8.36,
         "has_closed_api_pct": 6.84,
         "has_prompt_eval_pct": 60.42,
-        "mean_fwci": 4.191,
-        "median_fwci": 1.173,
-        "mean_citations": 25.27
+        "mean_fwci": 4.454,
+        "median_fwci": 1.44,
+        "mean_citations": 35.1
       },
       "academia_small": {
         "count": 5431,
+        "fwci_window": "2023-2025",
+        "fwci_count": 3779,
         "has_compute_heavy_pct": 28.12,
         "has_open_llm_pct": 7.0,
         "has_closed_api_pct": 5.56,
         "has_prompt_eval_pct": 56.73,
-        "mean_fwci": 3.367,
-        "median_fwci": 0.848,
-        "mean_citations": 19.11
+        "mean_fwci": 3.629,
+        "median_fwci": 1.011,
+        "mean_citations": 26.4
       }
     }
   },

@@ -77,13 +77,17 @@ def run_resource_stratification(ana: pd.DataFrame) -> dict:
         }
 
     recent = ana[ana["year"].between(2023, 2026)]
+    recent_fwci = ana[ana["year"].between(2023, 2025)]
     recent_compare = {}
     for t in tiers:
         g = recent[recent["resource_tier"] == t]
-        fwci_vals = g["fwci"].dropna()
-        cites = g["cited_by_count"].dropna()
+        g_fwci = recent_fwci[recent_fwci["resource_tier"] == t]
+        fwci_vals = g_fwci["fwci"].dropna()
+        cites = g_fwci["cited_by_count"].dropna()
         recent_compare[t] = {
             "count": int(len(g)),
+            "fwci_window": "2023-2025",
+            "fwci_count": int(len(fwci_vals)),
             "has_compute_heavy_pct": round(float(g["has_compute_heavy"].mean() * 100), 2),
             "has_open_llm_pct": round(float(g["has_open_llm"].mean() * 100), 2),
             "has_closed_api_pct": round(float(g["has_closed_api"].mean() * 100), 2),
@@ -275,7 +279,7 @@ def write_report(results: dict) -> None:
     lines.extend(
         [
             "",
-            "### 2023–2026 不同资源层级 AI 信号与影响力 (FWCI)",
+            "### 2023–2026 不同资源层级 AI 信号与影响力 (FWCI 限制在 2023–2025)",
             "| 资源层级 | 样本数 | 重算力词 | 开源 LLM | 闭源 API | Prompt/评测 | 平均 FWCI | 中位 FWCI |",
             "| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
         ]

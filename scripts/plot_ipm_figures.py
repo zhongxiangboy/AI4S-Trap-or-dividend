@@ -117,7 +117,7 @@ def plot_fig02(p2: dict, p3: dict) -> None:
         width=0.33,
         color=[COLORS[t] for t in tiers_ord],
         alpha=0.88,
-        label="Median FWCI (2023–2026)",
+        label="Median FWCI (2023–2025)",
     )
     for b, v in zip(bars, fwci_med):
         ax.text(b.get_x() + b.get_width() / 2, v + 0.04, f"{v:.2f}", ha="center", va="bottom", fontsize=9.5)
@@ -125,7 +125,7 @@ def plot_fig02(p2: dict, p3: dict) -> None:
     ax.axhline(1.0, color="#999999", linestyle="--", linewidth=1.1)
     ax.text(0.02, 1.04, "Field Avg (1.0)", fontsize=8.5, color="#666666")
     ax.set_ylabel("Median FWCI (Field-Weighted Citation Impact)")
-    ax.set_ylim(0, 2.25)
+    ax.set_ylim(0, 2.65)
 
     ax_r = ax.twinx()
     ax_r.spines["top"].set_visible(False)
@@ -227,9 +227,9 @@ def plot_fig05(p3: dict) -> None:
         capsize=4.5,
         markersize=7,
         linewidth=2.0,
-        label="log(1+FWCI) (Bottom Axis)",
+        label="ln(1+FWCI) (Bottom Axis)",
     )
-    ax.set_xlabel("Within-Author Effect on log(1+FWCI) (95% CI)", color="#2CA02C")
+    ax.set_xlabel("Within-Author Effect on ln(1+FWCI) (95% CI)", color="#2CA02C")
     ax.set_xlim(-0.38, 0.42)
 
     ax_t = ax.twiny()
@@ -353,8 +353,8 @@ def plot_fig09(p3: dict) -> None:
     dec = p3["module1_size_normalized_novelty"]["kitagawa_team_2019_2021_vs_2024_2026"]
     cats = [
         "Total Change\n(Δ Novelty)",
-        "Composition Effect\n(Small-Team Shrinkage:\n14.51%)",
-        "Behavioral Effect\n(Within-Group\nHomogenization: 85.49%)",
+        "Composition Effect\n(Team-Size Mix:\n14.51%)",
+        "Within-Group Effect\n(Within-Tier Shift:\n85.49%)",
     ]
     vals = [dec["delta_novelty"] * 1000, dec["composition_effect"] * 1000, dec["behavioral_effect"] * 1000]
     cis = [dec["delta_novelty_95ci"], dec["composition_effect_95ci"], dec["behavioral_effect_95ci"]]
@@ -397,11 +397,11 @@ def plot_fig10(p3: dict, p4: dict) -> None:
 
     ax.axvline(0, color="#333333", linestyle="--", linewidth=1.1)
     ax.barh(y_pos - 0.18, nov_b, xerr=nov_err, height=0.34, color="#1F77B4", alpha=0.88, capsize=3.5, label="Effect on Semantic Novelty (z-score, Model 4A + Style)")
-    ax.barh(y_pos + 0.18, fwci_b, xerr=fwci_err, height=0.34, color="#E15759", alpha=0.88, capsize=3.5, label="Effect on Citation Impact (log(1+FWCI), Model 4C)")
+    ax.barh(y_pos + 0.18, fwci_b, xerr=fwci_err, height=0.34, color="#E15759", alpha=0.88, capsize=3.5, label="Effect on Citation Impact (ln(1+FWCI), Model 4C)")
 
     ax.set_yticks(y_pos)
     ax.set_yticklabels([lbl for _, lbl in vars_order], fontsize=10)
-    ax.set_xlabel("Regression Coefficient (95% HC3 CI, Controlling Year/Venue/Topic FE)")
+    ax.set_xlabel("Regression Coefficient (Direction Comparison Across Scales, 95% HC3 CI)")
     ax.set_xlim(-0.28, 0.40)
     ax.set_title("Figure 10. Mirror Inversion: Drivers of Citation Impact Penalize Semantic Novelty", pad=12)
     ax.legend(frameon=False, loc="lower right", fontsize=9)
