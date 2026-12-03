@@ -1,4 +1,4 @@
-# The Industrialization Trap of AI Science: How Academic Mega-Teams Win Citations While Eroding Epistemic Vitality
+# Prosperity Without Epistemic Vitality? Academic Team Consolidation and the Citation–Novelty Divide in AI-Era NLP
 
 Reproduction repository (`https://github.com/zhongxiangboy/AI4S-Trap-or-dividend`) containing datasets, analysis pipeline, aggregated empirical outputs, and publication figures for the study investigating organizational consolidation, researcher mobility, and epistemic vitality in flagship NLP publishing (ACL Anthology, 2016–2026).
 

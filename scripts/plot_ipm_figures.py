@@ -377,7 +377,7 @@ def plot_fig09(p3: dict) -> None:
 
 
 def plot_fig10(p3: dict, p4: dict) -> None:
-    fig, ax = plt.subplots(figsize=(8.6, 5.0))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10.4, 4.8), sharey=True)
     m4a = p4["module_a_style_decoupling"]["model_4a_with_style_controls"]["coefficients"]
     m4c = p3["module4_paper_regressions"]["model_4c_log_fwci_interactions_2020_2025"]["coefficients"]
 
@@ -395,16 +395,26 @@ def plot_fig10(p3: dict, p4: dict) -> None:
     fwci_b = [m4c[k]["coef"] for k, _ in vars_order]
     fwci_err = [1.96 * m4c[k]["se_hc3"] for k, _ in vars_order]
 
-    ax.axvline(0, color="#333333", linestyle="--", linewidth=1.1)
-    ax.barh(y_pos - 0.18, nov_b, xerr=nov_err, height=0.34, color="#1F77B4", alpha=0.88, capsize=3.5, label="Effect on Semantic Novelty (z-score, Model 4A + Style)")
-    ax.barh(y_pos + 0.18, fwci_b, xerr=fwci_err, height=0.34, color="#E15759", alpha=0.88, capsize=3.5, label="Effect on Citation Impact (ln(1+FWCI), Model 4C)")
+    ax1.axvline(0, color="#333333", linestyle="--", linewidth=1.1)
+    ax1.barh(y_pos, nov_b, xerr=nov_err, height=0.52, color="#1F77B4", alpha=0.88, capsize=3.5)
+    ax1.set_yticks(y_pos)
+    ax1.set_yticklabels([lbl for _, lbl in vars_order], fontsize=10)
+    ax1.set_xlim(-0.26, 0.04)
+    ax1.set_xlabel("Semantic Novelty (z-score, Model 4A + Style)")
+    ax1.set_title("Panel A. Semantic Novelty", fontsize=11, fontweight="bold")
 
-    ax.set_yticks(y_pos)
-    ax.set_yticklabels([lbl for _, lbl in vars_order], fontsize=10)
-    ax.set_xlabel("Regression Coefficient (Direction Comparison Across Scales, 95% HC3 CI)")
-    ax.set_xlim(-0.28, 0.40)
-    ax.set_title("Figure 10. Mirror Inversion: Drivers of Citation Impact Penalize Semantic Novelty", pad=12)
-    ax.legend(frameon=False, loc="lower right", fontsize=9)
+    ax2.axvline(0, color="#333333", linestyle="--", linewidth=1.1)
+    ax2.barh(y_pos, fwci_b, xerr=fwci_err, height=0.52, color="#E15759", alpha=0.88, capsize=3.5)
+    ax2.set_xlim(-0.04, 0.38)
+    ax2.set_xlabel("Citation Impact (ln(1+FWCI), Model 4C)")
+    ax2.set_title("Panel B. Citation Impact", fontsize=11, fontweight="bold")
+
+    fig.suptitle(
+        "Figure 10. Mirror Inversion: Opposite-Signed Associations Across Outcome Scales (95% HC3 CI)",
+        fontsize=12.5,
+        fontweight="bold",
+        y=1.01,
+    )
     fig.tight_layout()
     save_fig(fig, "fig10_mirror_inversion")
 
